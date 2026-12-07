@@ -36,6 +36,7 @@ This is a microrepository to excecise pull request in github (2026ver)
   * Hello! Enjoying Software Systems Development at NAIST — happy contributing!
   * Bonjour! I'm Theo.
   * Hello! I'm Alex!
+  * Thy strength befits a crown.
 * bottom:
 Add nothing below after
 ####
